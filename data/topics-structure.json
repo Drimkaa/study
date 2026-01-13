@@ -1,0 +1,118 @@
+{
+  "_comments": {
+    "description": "Структура групп топиков. Поле '_topicTitles' - справочная информация для удобства редактирования.",
+    "usage": "Перераспределите slug'и из массива topics между группами. Создавайте новые группы по необходимости."
+  },
+  "_topicTitles": {
+    "abc-analysis-method": "Метод ABC-анализ: Приоритезация проблем",
+    "ahp-analytic-hierarchy-process": "Метод анализа иерархий (МАИ) и его модификации",
+    "alternatives-criteria-assessment": "Альтернативы и критерии оценки в принятии решений",
+    "brainstorming-method": "Мозговой штурм (brainstorming)",
+    "coaching-method": "Метод «Коучинг» (Развивающее консультирование)",
+    "collective-decision-conferences": "Метод конференций идей",
+    "collective-decision-making": "Коллективные решения: теория голосования и групповой выбор",
+    "decision-making-roles": "Роли участников в процессе принятия решений",
+    "decision-process-pareto": "Этапы процесса принятия решений и множество Парето",
+    "decision-support-systems": "Системы поддержки принятия решений",
+    "decision-task-types": "Типы задач многокритериального принятия решений",
+    "delphi-method": "Метод Дельфи: Экспертная оценка",
+    "expert-methods-full": "Экспертные методы принятия решений",
+    "focal-object-method": "Метод фокальных объектов (МФО)",
+    "garlands-of-randomness-and-associations": "Метод гирлянд случайностей и ассоциаций",
+    "ik-result-triz-method": "Метод Идеального Конечного Результата (ИКР)",
+    "ishikawa-diagram-method": "Метод «Диаграмма Исикавы» (Рыбий скелет)",
+    "lab1": "Лаба 1. Метод анализа иерархий (МАИ): Аддитивная свёртка",
+    "lab2": "Лаба 2. Мультипликативный МАИ (ММАИ): Метод анализа иерархий",
+    "lab3": "Лаба 3. Метод ELECTRE: Ранжирование многокритериальных альтернатив",
+    "maut-decision-making": "Многокритериальная теория полезности (MAUT) и методы принятия решений",
+    "morphological-analysis-method": "Метод «Морфологический анализ» (Морфологическая матрица)",
+    "network": "Компьютерные Сети",
+    "operations-research-multicriteria": "Исследование операций и многокритериальное принятие решений",
+    "pbc-operator-triz": "Оператор РВС (Размеры, Время, Стоимость)",
+    "pdpc-method": "Метод PDPC: Планирование принятия решений",
+    "quality-criteria-systems-complete": "Критерии качества и эффективности систем",
+    "ship-council-method": "Метод «Корабельный совет» (Совещание пиратов)",
+    "six-thinking-hats-method": "Метод «Шесть шляп мышления»",
+    "subjective-models-decision-making": "Задачи принятия решений с субъективными моделями",
+    "vector-multicriteria-optimization": "Векторная многокритериальная оптимизация"
+  },
+  "groups": [
+    {
+      "id": "main-concepts",
+      "title": "Основные понятия и определения",
+      "topics": [
+        "decision-support-systems",
+        "decision-making-roles",
+        "alternatives-criteria-assessment",
+       
+        "decision-process-pareto"
+      ]
+    },
+    {
+      "id": "criteria-assessment",
+      "title": "Критерии оценки систем",
+      "topics": [ "quality-criteria-systems-complete"]
+    },
+    {
+      "id": "vector-optimization",
+      "title": "Векторная (многокритериальная) оптимизация",
+      "topics": [
+        "vector-multicriteria-optimization"
+      ]
+    },
+    {
+      "id": "objective-models",
+      "title": "Многокритериальные решения при объективных моделях",
+      "topics": [
+        "operations-research-multicriteria",
+        "decision-task-types"
+      ]
+    },
+    {
+      "id": "subjective-models",
+      "title": "Многокритериальные задачи принятия решений с субъективными моделями",
+      "topics": [
+        "maut-decision-making",
+        "subjective-models-decision-making",
+        "ahp-analytic-hierarchy-process"
+      ]
+    },
+    {
+      "id": "expert-methods",
+      "title": "Экспертное оценивание",
+      "topics": [
+        "expert-methods-full"
+      ]
+    },
+    {
+      "id": "decision-making-methods",
+      "title": "Коллективные решения",
+      "topics": [
+        "collective-decision-making",
+        "collective-decision-conferences",
+        "delphi-method",
+        "ik-result-triz-method",
+        "brainstorming-method",
+        "pbc-operator-triz",
+        "focal-object-method",
+        "abc-analysis-method",
+        "ishikawa-diagram-method",
+        "pdpc-method",
+        "garlands-of-randomness-and-associations",
+        "ship-council-method",
+        "morphological-analysis-method",
+        "six-thinking-hats-method",
+        "coaching-method"
+      ]
+    },
+    {
+      "id": "labs",
+      "title": "Лабораторные работы",
+      "topics": [
+        "lab1",
+        "lab2",
+        "lab3"
+      ]
+    }
+  ]
+}
